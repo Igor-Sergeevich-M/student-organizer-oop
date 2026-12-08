@@ -21,15 +21,7 @@
       <ColumnDefinition Width="1*"/>
     </Grid.ColumnDefinitions>
 
-    <!-- Заголовок -->
-    <StackPanel Grid.Row="0" Grid.ColumnSpan="5" Orientation="Horizontal" Margin="0,0,0,16">
-      <TextBlock Text="FOCUS" FontSize="34" FontWeight="Black"/>
-      <TextBlock Text="GRID" FontSize="34" FontWeight="Black" Foreground="{StaticResource AcidBrush}"/>
-      <TextBlock Text="  Органайзер студента · пять задач, один таймер, ноль отвлечений"
-                 FontSize="14" VerticalAlignment="Bottom" Margin="12,0,0,8"
-                 Foreground="{StaticResource MutedBrush}"/>
-    </StackPanel>
-
+    
     <!-- ЗАДАЧИ -->
     <Border Grid.Row="1" Grid.Column="0" Style="{StaticResource Card}">
       <Grid>
